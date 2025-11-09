@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lucre com o Celular - Método Oficial</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #f8f9fa;
+      color: #222;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: linear-gradient(135deg, #007bff, #6610f2);
+      color: white;
+      text-align: center;
+      padding: 80px 20px 60px;
+    }
+
+    header h1 {
+      font-size: 2.8em;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    header h3 {
+      font-weight: 400;
+      margin-top: 10px;
+      font-size: 1.2em;
+      opacity: 0.9;
+    }
+
+    .video-section {
+      margin-top: 40px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .video-section iframe {
+      width: 90%;
+      max-width: 720px;
+      height: 405px;
+      border: none;
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+    }
+
+    .cta-button {
+      display: inline-block;
+      background: linear-gradient(135deg, #00c851, #007e33);
+      color: white;
+      padding: 18px 35px;
+      font-size: 1.3em;
+      font-weight: 700;
+      border-radius: 8px;
+      text-decoration: none;
+      margin: 25px 0;
+      transition: all 0.3s ease;
+      animation: pulse 2s infinite;
+    }
+
+    .cta-button:hover {
+      transform: scale(1.07);
+      background: linear-gradient(135deg, #007e33, #00c851);
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(0,200,81,0.6); }
+      70% { box-shadow: 0 0 0 20px rgba(0,200,81,0); }
+      100% { box-shadow: 0 0 0 0 rgba(0,200,81,0); }
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 60px auto;
+      padding: 40px 20px;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #111;
+      margin: 40px 0 15px;
+      font-weight: 600;
+    }
+
+    ul { margin-left: 20px; }
+
+    .bonus, .faq, .depoimentos {
+      background: #f1f1f1;
+      padding: 25px;
+      border-radius: 10px;
+      margin-top: 30px;
+    }
+
+    .highlight {
+      color: #007bff;
+      font-weight: bold;
+    }
+
+    .timer {
+      text-align: center;
+      background: #ffe600;
+      padding: 20px;
+      border-radius: 10px;
+      margin-top: 20px;
+      font-size: 1.2em;
+      font-weight: bold;
+      color: #111;
+    }
+
+    .floating-cta {
+      position: fixed;
+      bottom: 15px;
+      right: 15px;
+      background: linear-gradient(135deg, #00c851, #007e33);
+      color: white;
+      padding: 15px 25px;
+      font-weight: 700;
+      border-radius: 50px;
+      text-decoration: none;
+      font-size: 1.1em;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      z-index: 999;
+      transition: all 0.3s ease;
+      animation: pulse 2s infinite;
+    }
+
+    .floating-cta:hover {
+      transform: scale(1.05);
+      background: linear-gradient(135deg, #007e33, #00c851);
+    }
+
+    footer {
+      background: #111;
+      color: #ccc;
+      text-align: center;
+      padding: 25px;
+      font-size: 0.9em;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 700px) {
+      header h1 { font-size: 2em; }
+      header h3 { font-size: 1em; }
+      .video-section iframe { height: 250px; }
+      .floating-cta { font-size: 1em; padding: 12px 20px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ====== HERO + VSL ====== -->
+  <header>
+    <h1>💼 LUCRE COM O CELULAR</h1>
+    <h3>Transforme seu celular em uma máquina de renda em 30 dias 📱</h3>
+
+    <div class="video-section">
+      <!-- 🔴 Substitua o link abaixo pelo seu vídeo de vendas -->
+      <iframe src="https://www.youtube.com/embed/VIDEO_ID_AQUI"
+              title="Lucre com o Celular - VSL Oficial"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen></iframe>
+    </div>
+
+    <a href="#comprar" class="cta-button">QUERO COMEÇAR AGORA</a>
+  </header>
+
+  <!-- ====== MAIN CONTENT ====== -->
+  <div class="container">
+    <h2>🚀 O que é o método “Lucre com o Celular”</h2>
+    <p>
+      O <strong>Lucre com o Celular</strong> é um <strong>curso online 100% prático</strong> 
+      que ensina passo a passo como gerar renda na internet usando apenas o seu celular — 
+      mesmo que você nunca tenha vendido nada antes.
+    </p>
+
+    <h2>📘 O que você vai aprender</h2>
+    <ul>
+      <li>📱 <strong>Módulo 1:</strong> Mentalidade e os 3 caminhos reais da renda digital</li>
+      <li>🎬 <strong>Módulo 2:</strong> Como criar vídeos virais sem aparecer</li>
+      <li>💰 <strong>Módulo 3:</strong> Ganhe com marketing de afiliados</li>
+      <li>🤖 <strong>Módulo 4:</strong> Automatize tudo com Inteligência Artificial</li>
+      <li>🚀 <strong>Módulo 5:</strong> Escale e construa um negócio digital sólido</li>
+    </ul>
+
+    <div class="bonus">
+      <h2>🎁 Bônus exclusivos (limitados)</h2>
+      <ul>
+        <li>✅ 30 roteiros prontos para vídeos virais</li>
+        <li>✅ Pack de legendas e descrições prontas</li>
+        <li>✅ Grupo VIP no Telegram</li>
+        <li>✅ Checklist de rotina lucrativa</li>
+        <li>✅ Aulas extras de mini-infoprodutos</li>
+      </ul>
+    </div>
+
+    <h2>💡 Para quem é o curso</h2>
+    <ul>
+      <li>✔️ Pessoas que querem começar do zero</li>
+      <li>✔️ Mães, estudantes e CLTs buscando renda extra</li>
+      <li>✔️ Quem quer trabalhar de casa</li>
+      <li>✔️ Quem busca liberdade financeira</li>
+    </ul>
+
+    <div class="depoimentos">
+      <h2>💬 Depoimentos de alunos</h2>
+      <p><em>“Em menos de 15 dias fiz minhas primeiras vendas. Curso direto ao ponto!” — Carla M.</em></p>
+      <p><em>“Aprendi a usar IA e agora ganho com vídeos no TikTok.” — Rafael T.</em></p>
+      <p><em>“Nunca imaginei que seria possível lucrar sem aparecer.” — Fernanda L.</em></p>
+    </div>
+
+    <h2>💰 Oferta Especial</h2>
+    <p>De <del>R$197</del> por apenas <span class="highlight">R$97 à vista</span>  
+    ou <span class="highlight">12x de R$9,70</span> 💳</p>
+
+    <div class="timer">
+      ⏳ Oferta expira em: <span id="countdown">00:30:00</span>
+    </div>
+
+    <p style="text-align:center; margin-top:15px;"><strong>⚡ Acesso imediato + garantia de 7 dias</strong></p>
+
+    <div style="text-align:center;">
+      <a id="comprar" href="#" class="cta-button">GARANTIR MINHA VAGA AGORA</a>
+    </div>
+
+    <div class="faq">
+      <h2>📞 Dúvidas Frequentes</h2>
+      <p><strong>Preciso aparecer?</strong> Não. Todas as estratégias funcionam sem mostrar o rosto.</p>
+      <p><strong>Funciona para iniciantes?</strong> Sim! O curso é feito pra quem está começando do zero.</p>
+      <p><strong>Quanto tempo por dia preciso?</strong> De 1 a 2 horas diárias já são suficientes.</p>
+      <p><strong>E se eu não gostar?</strong> Você tem <strong>7 dias de garantia total</strong>. Se não gostar, recebe o reembolso completo.</p>
+    </div>
+  </div>
+
+  <!-- BOTÃO FIXO -->
+  <a href="#comprar" class="floating-cta">💥 QUERO GARANTIR MINHA VAGA</a>
+
+  <footer>
+    <p>© 2025 Lucre com o Celular — Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- SCRIPT DO TEMPORIZADOR -->
+  <script>
+    let totalSeconds = 30 * 60; // 30 minutos
+    const countdownEl = document.getElementById("countdown");
+
+    function updateTimer() {
+      const minutes = Math.floor(totalSeconds / 60);
+      const seconds = totalSeconds % 60;
+      countdownEl.textContent = `${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`;
+      if (totalSeconds > 0) totalSeconds--;
+      else countdownEl.textContent = "00:00:00";
+    }
+
+    setInterval(updateTimer, 1000);
+  </script>
+
+</body>
+</html>
